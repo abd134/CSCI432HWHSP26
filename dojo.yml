@@ -1,54 +1,53 @@
-id: homework1
-name: CSCI 43200 Homework1
+id: homeworkH
+name: CSCI 43200 Honors Homework
 type: topic
 
 modules:
 
-  - id: "crypto"
-    name: Cryptography
-    description: Homework 1 for CSCI 43200 Purdue Spring 2026
+  - id: "asymmetriccryptography"
+    name: Asymmetric Cryptography
+    description: Honors Homework for CSCI 43200 Purdue Spring 2026
 
     challenges:
 
       - import:
           dojo: intro-to-cybersecurity
           module: cryptography
-          challenge: level-4
+          challenge: level-6
         name: Task 1
 
       - import:
           dojo: intro-to-cybersecurity
           module: cryptography
-          challenge: cpa
+          challenge: dhke-aes
         name: Task 2
 
       - import:
           dojo: intro-to-cybersecurity
           module: cryptography
-          challenge: aes-cbc
+          challenge: level-7
         name: Task 3
 
       - import:
           dojo: intro-to-cybersecurity
           module: cryptography
-          challenge: aes-cbc-corrupt
+          challenge: level-8
         name: Task 4
 
       - import:
           dojo: intro-to-cybersecurity
           module: cryptography
-          challenge: aes-cbc-corrupt-resize
+          challenge: level-11
         name: Task 5
 
       - import:
           dojo: intro-to-cybersecurity
           module: cryptography
-          challenge: aes-cbc-poa
+          challenge: level-12
         name: Task 6
 
       - import:
           dojo: intro-to-cybersecurity
           module: cryptography
-          challenge: level-9
+          challenge: rsa-sig
         name: Task 7
-    
