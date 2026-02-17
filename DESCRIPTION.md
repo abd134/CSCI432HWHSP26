@@ -1,1 +1,1 @@
-CSCI 43200 Spring 2026 Homework 1
+CSCI 43200 Spring 2026 Honors Homework
